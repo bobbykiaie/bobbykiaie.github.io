@@ -4,7 +4,40 @@ title: Set by Set
 permalink: /
 ---
 
-# Set by Set
+<section class="sbs-block" aria-labelledby="block-title">
+  <div class="sbs-label">Strength training &nbsp; / &nbsp; 4 days a week</div>
+  <h2 id="block-title">Build your 12-week block</h2>
+  <p>Start with a free upper/lower plan. Build a base, work toward heavier sets, then finish with a lighter recovery week.</p>
+  <div class="sbs-phases" aria-label="Plan phases">
+    <div>Base<span>Weeks 1–4</span></div>
+    <div>Strength<span>Weeks 5–8</span></div>
+    <div>Peak<span>Weeks 9–11</span></div>
+    <div>Deload<span>Week 12</span></div>
+  </div>
+  <div class="sbs-actions">
+    <a href="https://set-by-set-ai-gateway.set-by-set.workers.dev/p/ul4-12w1">Open the 12-week plan</a>
+    <a href="https://apps.apple.com/app/id6780252393">Get Set by Set on the App Store</a>
+  </div>
+  <p class="sbs-note">New to the app? Install it, come back here and open the plan. Tap <strong>Add to My Plans</strong> to save it. Free includes up to three saved plans.</p>
+</section>
+<style>
+.sbs-block{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;background:#0b1e3d;color:white;border-radius:22px;padding:clamp(20px,4vw,32px);margin:0 0 28px;text-align:left}
+.sbs-block .sbs-label{color:#a5cbff;letter-spacing:.08em;text-transform:uppercase;font-size:11px;font-weight:650}
+.sbs-block h2{font-weight:700;font-size:clamp(29px,5vw,39px);letter-spacing:-.035em;line-height:1.08;margin:12px 0}
+.sbs-block p{color:#e3eeff;line-height:1.45;font-size:16px;margin:0}
+.sbs-phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:24px 0}
+.sbs-phases div{border-top:4px solid #97c6ff;padding-top:8px;font-size:15px;font-weight:600}
+.sbs-phases div:nth-child(2){border-color:#639fff}.sbs-phases div:nth-child(3){border-color:#2f7df7}.sbs-phases div:last-child{border-color:#59d8b1}
+.sbs-phases span{display:block;color:#ceddf4;font-size:13px;font-weight:400}
+.sbs-actions{display:flex;flex-wrap:wrap;gap:10px}
+.sbs-actions a,.sbs-actions a:visited{display:flex;flex:1 1 205px;align-items:center;justify-content:center;min-height:48px;padding:0 12px;border-radius:13px;background:#fff;color:#0c3778;font-size:15px;line-height:1.3;font-weight:650;text-align:center;text-decoration:none}
+.sbs-actions a+a,.sbs-actions a+a:visited{color:white;background:#213c65}
+.sbs-actions a:hover{text-decoration:underline}.sbs-actions a:focus-visible{outline:3px solid #70e2c6;outline-offset:3px}
+.sbs-block .sbs-note{margin-top:14px;font-size:14px;color:#d6e6ff}
+@media(max-width:440px){.sbs-phases{grid-template-columns:1fr 1fr;row-gap:15px}}
+</style>
+
+## About Set by Set
 
 Set by Set is an iPhone and Apple Watch strength-training app that helps lifters build single-week or multi-phase workout plans, log sets and effort with auto-saved drafts, track weekly volume on a 3D muscle figure, share or rate community plans, compete with friends on consistency and effort, and receive adaptive coaching. Its core planner and workout tools work without an account; optional iCloud, Apple Health, Apple Watch, Bluetooth heart-rate, and social features remain under the user's control.
 
