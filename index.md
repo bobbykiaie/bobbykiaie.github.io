@@ -16,7 +16,16 @@ permalink: /
   </div>
   <div class="sbs-actions">
     <a href="https://set-by-set-ai-gateway.set-by-set.workers.dev/p/ul4-12w1">Open the 12-week plan</a>
-    <a href="https://apps.apple.com/app/id6780252393">Get Set by Set on the App Store</a>
+    <a id="sbs-store" href="https://apps.apple.com/app/apple-store/id6780252393?pt=126476627&amp;ct=website_main&amp;mt=8">Get Set by Set on the App Store</a>
+    <script>
+      // Keep the plan link intact and tag only downloads from the New Year landing URL.
+      if (new URLSearchParams(window.location.search).get('ct') === 'newyear_2027') {
+        const store = document.getElementById('sbs-store');
+        const destination = new URL(store.href);
+        destination.searchParams.set('ct', 'newyear_2027');
+        store.href = destination.href;
+      }
+    </script>
   </div>
   <p class="sbs-note">New to the app? Install it, come back here and open the plan. Tap <strong>Add to My Plans</strong> to save it. Free includes up to three saved plans.</p>
 </section>
