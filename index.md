@@ -4,6 +4,39 @@ title: Set by Set
 permalink: /
 ---
 
+<!-- Set by Set holiday offer, December 2026 -->
+<aside id="sbs-holiday" class="sbs-block" aria-labelledby="sbs-holiday-title" hidden>
+  <div class="sbs-label">Holiday sale &nbsp; / &nbsp; December 20–27</div>
+  <h2 id="sbs-holiday-title">Get Pro for life.</h2>
+  <p>Pay once for next-set targets, recovery-based rest and progress charts. No subscription required.</p>
+  <p class="sbs-price"><strong>US$49.99</strong> &nbsp; <s>US$69.99</s> &nbsp; · &nbsp; Save US$20 in the US. Local prices vary.</p>
+  <div class="sbs-actions"><a href="https://apps.apple.com/app/apple-store/id6780252393?pt=126476627&amp;ct=christmas_2026&amp;mt=8">Get Set by Set on the App Store</a></div>
+  <p class="sbs-note">In the app, open Pro and select <strong>Lifetime</strong>. Wait until you see the discounted price before tapping <strong>Buy Lifetime</strong>. The free trial is for Yearly.</p>
+</aside>
+<style>
+#sbs-holiday{background:radial-gradient(ellipse at top right,#163c79,transparent 70%),#0b101a;border-top:4px solid #2f7df7;margin-bottom:18px}
+#sbs-holiday[hidden]{display:none}
+#sbs-holiday .sbs-price{margin:16px 0 20px;font-size:14px}
+#sbs-holiday .sbs-price strong{color:white;font-size:22px}
+#sbs-holiday .sbs-actions a{background:#145cc9;color:white}
+#sbs-holiday .sbs-note{font-size:14px;color:#dbeafe}
+</style>
+<script>
+(function () {
+  const banner = document.getElementById('sbs-holiday');
+  function refreshOffer() {
+    const now = new Date();
+    banner.hidden = now < new Date(2026, 11, 20) || now >= new Date(2026, 11, 28)
+      || new URLSearchParams(window.location.search).get('ct') === 'newyear_2027';
+  }
+  refreshOffer();
+  window.addEventListener('pageshow', refreshOffer);
+  document.addEventListener('visibilitychange', refreshOffer);
+  if (!banner.hidden) window.setInterval(refreshOffer, 60000);
+})();
+</script>
+<!-- End Set by Set holiday offer -->
+
 <section class="sbs-block" aria-labelledby="block-title">
   <div class="sbs-label">Strength training &nbsp; / &nbsp; 4 days a week</div>
   <h2 id="block-title">Build your 12-week block</h2>
