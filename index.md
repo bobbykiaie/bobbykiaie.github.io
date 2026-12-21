@@ -6,33 +6,55 @@ permalink: /
 
 <!-- Set by Set holiday offer, December 2026 -->
 <aside id="sbs-holiday" class="sbs-block" aria-labelledby="sbs-holiday-title" hidden>
-  <div class="sbs-label">Holiday sale &nbsp; / &nbsp; December 20–27</div>
-  <h2 id="sbs-holiday-title">Get Pro for life.</h2>
-  <p>Pay once for next-set targets, recovery-based rest and progress charts. No subscription required.</p>
-  <p class="sbs-price"><strong>US$49.99</strong> &nbsp; <s>US$69.99</s> &nbsp; · &nbsp; Save US$20 in the US. Local prices vary.</p>
-  <div class="sbs-actions"><a href="https://apps.apple.com/app/apple-store/id6780252393?pt=126476627&amp;ct=christmas_2026&amp;mt=8">Get Set by Set on the App Store</a></div>
-  <p class="sbs-note">In the app, open Pro and select <strong>Lifetime</strong>. Wait until you see the discounted price before tapping <strong>Buy Lifetime</strong>. The free trial is for Yearly.</p>
+  <div class="sbs-label">Holiday sale &nbsp; · &nbsp; Through Dec 27</div>
+  <h2 id="sbs-holiday-title">Save on Pro Yearly</h2>
+  <div id="sbs-year">
+    <p class="sbs-rate"><strong>US$19.99</strong> for your first year</p>
+    <p>Eligible new subscribers start with a 14-day free trial. Renews at US$29.99 a year.</p>
+    <div class="sbs-actions"><a href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6780252393&amp;code=SBSYEAR26">Redeem Yearly on the App Store</a></div>
+  </div>
+  <div class="sbs-option" id="sbs-month">
+    <p><strong>Monthly</strong> · US$2.99 for your first month<br>Renews at US$4.99 a month.</p>
+    <a href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6780252393&amp;code=SBSMONTH26">Redeem Monthly →</a>
+  </div>
+  <div class="sbs-option" id="sbs-life">
+    <p><strong>Lifetime</strong> · US$49.99 once <s>US$69.99</s><br>Open Pro in the app and select Lifetime.</p>
+    <a href="https://apps.apple.com/app/apple-store/id6780252393?pt=126476627&amp;ct=christmas_2026&amp;mt=8">Get Set by Set →</a>
+  </div>
+  <p class="sbs-note" id="sbs-terms">Subscription offers are for new subscribers and those whose plans have expired. Redeem above before subscribing. Plans renew automatically unless canceled. Redeem by Dec 27 at 11:59 p.m. Pacific while codes last.</p>
+  <p class="sbs-note">US prices shown. Confirm your local offer and eligibility with Apple before purchase.</p>
 </aside>
 <style>
-#sbs-holiday{background:radial-gradient(ellipse at top right,#163c79,transparent 70%),#0b101a;border-top:4px solid #2f7df7;margin-bottom:18px}
-#sbs-holiday[hidden]{display:none}
-#sbs-holiday .sbs-price{margin:16px 0 20px;font-size:14px}
-#sbs-holiday .sbs-price strong{color:white;font-size:22px}
-#sbs-holiday .sbs-actions a{background:#145cc9;color:white}
-#sbs-holiday .sbs-note{font-size:14px;color:#dbeafe}
+#sbs-holiday{background:radial-gradient(ellipse at top right,#163c79,transparent 69%),#0b101a;border-top:4px solid #2f7df7;margin-bottom:18px}
+#sbs-holiday[hidden],#sbs-holiday [hidden]{display:none}
+#sbs-holiday h2{color:white}
+#sbs-holiday strong{color:white}
+#sbs-holiday .sbs-rate{margin:0 0 5px}
+#sbs-holiday .sbs-rate strong{font-size:26px;letter-spacing:-.03em}
+#sbs-holiday a{color:#abd2ff;font-weight:650}
+#sbs-holiday .sbs-actions a{background:#165ccc;color:white;margin-top:18px}
+#sbs-holiday .sbs-option{display:flex;align-items:center;flex-wrap:wrap;column-gap:12px;border-top:1px solid #48607d;margin-top:16px;padding-top:15px}
+#sbs-holiday .sbs-option p{flex:1 1 290px}
+#sbs-holiday .sbs-option a{display:flex;align-items:center;min-height:44px;font-size:15px}
+#sbs-holiday .sbs-note{font-size:14px;color:#dbeafe;margin-top:10px}
 </style>
 <script>
 (function () {
-  const banner = document.getElementById('sbs-holiday');
+  const el = id => document.getElementById('sbs-' + id);
+  const isPlan = new URLSearchParams(window.location.search).get('ct') === 'newyear_2027';
   function refreshOffer() {
     const now = new Date();
-    banner.hidden = now < new Date(2026, 11, 20) || now >= new Date(2026, 11, 28)
-      || new URLSearchParams(window.location.search).get('ct') === 'newyear_2027';
+    const plans = now >= new Date('2026-12-20T08:00:00Z') && now < new Date('2026-12-28T08:00:00Z');
+    const life = now >= new Date(2026, 11, 20) && now < new Date(2026, 11, 28);
+    el('holiday').hidden = isPlan || !(plans || life);
+    el('year').hidden = el('month').hidden = el('terms').hidden = !plans;
+    el('life').hidden = !life;
+    el('holiday-title').textContent = plans ? 'Save on Pro Yearly' : 'Save on Pro Lifetime';
   }
   refreshOffer();
   window.addEventListener('pageshow', refreshOffer);
   document.addEventListener('visibilitychange', refreshOffer);
-  if (!banner.hidden) window.setInterval(refreshOffer, 60000);
+  if (!el('holiday').hidden) window.setInterval(refreshOffer, 15000);
 })();
 </script>
 <!-- End Set by Set holiday offer -->
