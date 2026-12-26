@@ -82,7 +82,7 @@ permalink: /
       }
     </script>
   </div>
-  <p class="sbs-note">New to the app? Install it, come back here and open the plan. Tap <strong>Add to My Plans</strong> to save it. Free includes up to three saved plans.</p>
+  <p class="sbs-note">New to the app? Install it, come back here and open the plan. Tap <strong>Add to my plans</strong> to save it. Free includes up to three saved plans.</p>
 </section>
 <style>
 .sbs-block{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;background:#0b1e3d;color:white;border-radius:22px;padding:clamp(20px,4vw,32px);margin:0 0 28px;text-align:left}
@@ -103,7 +103,7 @@ permalink: /
 
 ## About Set by Set
 
-Set by Set is an iPhone and Apple Watch strength-training app that helps lifters build single-week or multi-phase workout plans, log sets and effort with auto-saved drafts, track weekly volume on a 3D muscle figure, share or rate community plans, compete with friends on consistency and effort, and receive adaptive coaching. Its core planner and workout tools work without an account; optional iCloud, Apple Health, Apple Watch, Bluetooth heart-rate, and social features remain under the user's control.
+Set by Set is a workout journal and lifting tracker for iPhone and Apple Watch. You log your sets, reps and weights, see the muscles you trained in 3D, and follow a plan you built, imported or asked Coach for. You can use it without an account and without ads. iCloud, Apple Health, Apple Watch, Bluetooth heart rate and challenges with friends are there if you want them.
 
 ## Get Help
 
@@ -113,13 +113,33 @@ When contacting support, describe what you were doing and include your iPhone mo
 
 ## Common Questions
 
+### What is free, and what is Pro?
+
+Logging is free: every set, your full history, a 3D map of the muscles in each workout, the Apple Watch app, live heart rate, up to three plans of your own, and challenges with friends. Pro adds the coaching: a target for every set, plans built by Coach, changing a workout by asking, charts for each lift and a weekly muscle map.
+
+### How much is Pro?
+
+In the US it is $4.99 a month, $29.99 a year or $69.99 once for Lifetime, unless a sale is shown at the top of this page. New subscribers can try the yearly plan free for 14 days. The App Store shows the price in your country before you buy.
+
+### Can it tell me what to lift next?
+
+Yes, with Pro. It looks at what you did last time. Say you aim for three sets of 8 to 10 reps and got 10, 10 and 9: it can suggest one more rep at the same weight, and more weight once every set reaches 10. You decide whether to follow it.
+
+### Does it work on iPhone Duo?
+
+Yes. Stand it half-folded on a bench during a workout and Focus view opens by itself, with your set, then the rest countdown, on the upper half and reps, weight and Log set on the lower. Closed, tap Focus and the outer display shows one set at a time. Open, the log sits beside the muscles you have trained in that session. Focus view works on every iPhone, too.
+
+### Does it work with Apple Watch?
+
+Yes, and the Watch app is free. Log sets from your wrist and see your heart rate. From version 1.6, your Watch also taps your wrist when your rest is over, if heart rate is on.
+
 ### Is an account required?
 
 No. Set by Set's core planner, exercise library, workout logging, auto-saved drafts, and progress features work without a Set by Set account. Optional Sign in with Apple accounts unlock cloud-synced profile sharing, plan publishing and ratings, and free friend competitions.
 
 ### How do friend competitions protect my privacy?
 
-Competitions upload only qualifying workout counts, session duration, set counts, and personal-record flags needed for leaderboard points. Heart rate, cardio-response metrics, Apple Health data, bodyweight, raw weights/reps, and private workout notes are never uploaded.
+Other members see your name or handle and each workout's name, date, number of sets, records and points. Weights, reps, notes, heart rate, Apple Health data and bodyweight are never uploaded to a competition.
 
 ### How do I manage health connections?
 
@@ -127,7 +147,7 @@ Open Set by Set, tap the gear on **Today** to open Settings, then choose **Healt
 
 ### How do I connect Apple Watch or a Bluetooth heart-rate sensor?
 
-Start a workout and open the heart-rate menu. Apple Watch tracking can be enabled or disabled there. To use a compatible Bluetooth Heart Rate Service sensor, start a scan and choose the nearby device. Live samples and saved cardio-response insights stay on your device.
+Start a workout and open the heart-rate menu. Apple Watch tracking can be enabled or disabled there. To use a compatible Bluetooth Heart Rate Service sensor, start a scan and choose the nearby device. Live samples stay on your device. With Advanced Coach on, short heart-rate results, such as how far your heart rate fell between sets, can be part of what is sent to Anthropic.
 
 ### How do I remove my data?
 

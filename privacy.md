@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Set by Set Privacy Policy
 
-Effective date: November 26, 2026
+Effective date: December 26, 2026
 
 Set by Set is a strength-training planning and workout-tracking app. This policy explains what data the app accesses, how it uses that data, and the choices available to you.
 
@@ -22,17 +22,17 @@ This public Release does not offer Google sign-in or Google Health access, and i
 
 ## Optional Accounts
 
-Set by Set can be used without creating an account. Optional account creation is offered during initial app onboarding (`Continue without an account` is always available) and in **Settings → Account**. If you choose to sign in with Apple, Set by Set stores your account identifier, optional display name, optional `@handle`, avatar color choice, optional short bio, profile visibility preference (`private` or `public`), email address (including Apple Private Relay addresses if you hide your email), active session tokens, and—when you hold Pro—a link to your pseudonymous App Store subscription subject.
+Set by Set can be used without creating an account. Optional account creation is offered during initial app onboarding (under **Sign in**; no account is needed to continue) and in **Settings → Account**. If you choose to sign in with Apple, Set by Set stores your account identifier, optional display name, optional `@handle`, avatar color choice, optional short bio, profile visibility preference (`private` or `public`), email address (including Apple Private Relay addresses if you hide your email), active session tokens, and—when you hold Pro—a link to your pseudonymous App Store subscription subject.
 
 You can edit your profile or delete your account at any time in **Settings → Account → Delete account**. Deleting your account removes your server-side profile, handle, identities, and sessions, and revokes your Sign in with Apple token with Apple. Local plans and workout history on your device are not deleted unless you remove them yourself.
 
 ## Social Sharing, Community Plans, and Competitions
 
-If you choose to share a plan or workout recap link, Set by Set stores the shared plan or lifting-only workout summary (exercises, sets, reps, weights, duration, and optional caption) under a share link associated with your account. Public profiles are searchable by `@handle` when visibility is set to **Public**. When viewing plans in the **Community** catalog, signed-in users may optionally submit a 1–5 star rating, written review, and helpful votes; deleting an account removes those ratings and votes and recalculates plan rating summaries.
+If you choose to share a plan or workout recap link, Set by Set stores the shared plan or lifting-only workout summary (name, date, exercises, sets, reps, weights, records, duration, and optional caption) under a share link associated with your account. Public profiles are searchable by `@handle` or display name when visibility is set to **Public**. When viewing shared plans in the **Training Library**, signed-in users may optionally submit a 1–5 star rating, written review, and helpful votes. A rating also shows how many workouts you logged with the plan. If you save a shared plan while signed in, Set by Set stores that you saved it and how many workouts you have logged with it. Deleting an account removes those ratings, votes and saves and recalculates plan rating summaries.
 
-Signed-in users may also join or host optional, free friend Effort & Consistency competitions via invite codes or links. Competition check-ins upload only qualifying session dates, qualifying duration, set counts, personal-record counts/flags, and earned bonus flags needed to calculate leaderboard points under the competition rules. Heart-rate data, cardio-response metrics, Apple Health data, bodyweight, raw exercise loads/weights/reps, and private workout notes are never uploaded to competitions or included in shared workouts or plans.
+Signed-in users may also join or host optional, free friend Effort & Consistency competitions via invite codes or links. While you are in a competition, or an invitation to one is waiting for your answer, each workout you finish is uploaded as a check-in: the workout's name, date and duration, its set counts (planned, done, and how many were moderate or hard by your effort ratings), the number of muscles trained, the number of personal records and, if the workout came from a shared or library plan, which plan. Other members see your name or `@handle` and the workout's name, date, sets, records and points. Weights, reps, workout notes, heart-rate data, cardio-response metrics, Apple Health data and bodyweight are never uploaded to competitions. Shared plans and workouts never include heart-rate data, cardio-response metrics, Apple Health data or bodyweight. A shared plan includes the weights and notes typed into it.
 
-You can set your profile to **Private** (default) or **Public**, unpublish any shared plan or workout, leave or delete competition check-ins, and report content or block users across profiles, shared plans, shared workouts, plan reviews, and competitions directly in the app. Deleting your account permanently deletes your shared plans, shared workouts, plan ratings, competition memberships/check-ins/kudos, follow relationships, and block list.
+You can set your profile to **Private** (default) or **Public**, unpublish any shared plan or workout, leave a competition, delete a check-in by deleting its workout, report content across profiles, shared plans, shared workouts, plan reviews and competitions, and block users from profiles, shared plans, shared workouts and plan reviews directly in the app. Deleting your account permanently deletes your shared plans, shared workouts, plan ratings, competition memberships/check-ins/kudos, follow relationships, and block list.
 
 ## Purchases and Subscriptions
 
@@ -49,12 +49,12 @@ Policy for how Apple handles payment information.
 
 ## Data Collected by the Cloud Service
 
-Most of Set by Set runs on your device. The data below is collected only when you use cloud-backed Pro features, such as cloud coaching and its monthly credit allowance. Each record is keyed to an identifier derived from your App Store purchase, so the App Store privacy label lists this data as linked to you, even though Set by Set never receives your name, email, or Apple Account.
+Most of Set by Set runs on your device. The data below is collected only when you use cloud-backed Pro features, such as cloud coaching and its monthly credit allowance. Each record is keyed to an identifier derived from your App Store purchase, so the App Store privacy label lists this data as linked to you. The records themselves don't hold your name, email, or Apple Account. If you sign in with Apple, your Set by Set account, which can hold your name and email, is linked to that identifier.
 
 - **User ID.** A salted hash of your App Store original transaction identifier, and App Attest key identifiers for your devices. Used for app functionality (authorizing cloud features, keeping your credit balance, preventing fraud and abuse) and for analytics (counting how many people use cloud features).
 - **Purchase history.** Your Pro product, entitlement state, and purchase and expiration dates. Used to decide which features you can use.
 - **Usage data.** For each cloud request: the type of task, its credit cost, the AI model used, input and output token counts, estimated cost, response time, and an error category if it failed. Used to enforce your allowance and rate limits, and for analytics: measuring reliability, response time, and cost so the service can be operated and improved.
-- **Health, fitness, and other user content.** When you send a cloud coaching request, its prompt, selected workout or routine summaries, and, only if you turn on the separate control, compact health-derived status are sent to Anthropic to produce the reply, as described under AI Features. The Set by Set gateway does not store this content.
+- **Health, fitness, and other user content.** Cloud coaching sends a request to Anthropic when you ask Coach something, when it builds or changes a plan or reads one you import, and, automatically, for workout debriefs and weekly check-ins. A request can hold your message, selected workout or routine summaries and short heart-rate results from your workouts, such as how far your heart rate fell between sets, as described under AI Features. A summary from Apple Health is included only if you turn on the separate control. The Set by Set gateway does not store this content.
 
 Analytics are computed by Set by Set from these records; the app contains no third-party analytics or advertising SDK. This data is not used for advertising or tracking, is not sold, and is not combined with data from other companies.
 
@@ -68,9 +68,9 @@ Set by Set uses Apple platform services only for the functions you choose. Integ
 
 ## AI Features
 
-Set by Set preserves deterministic tools and can use Apple's on-device Foundation Model on supported devices. Pro users, Lifetime included, may separately opt in to developer-operated cloud coaching. Cloud consent can be revoked at any time. Health-derived cloud context has its own off-by-default control and payload preview.
+Set by Set preserves deterministic tools and can use Apple Intelligence on supported devices, either on the device itself or on Apple's Private Cloud Compute servers. Pro users, Lifetime included, may separately opt in to developer-operated cloud coaching. Cloud consent can be revoked at any time. A seven-day summary from Apple Health has its own off-by-default control and preview. That control doesn't cover heart-rate results from your workouts.
 
-Anthropic processes cloud requests with its Claude models as Set by Set's service provider. A request may include the prompt, bounded selected workout or routine summaries, deterministic tool results, evidence identifiers, and optional compact health-derived status context. It excludes raw heart-rate samples, full traces, daily HealthKit samples, full history, and unrelated notes. The Set by Set gateway stores no prompts, replies, routines, workout context, heart rate, or HealthKit summaries. Anthropic states that it does not train its models on API data by default; Set by Set does not opt in to sharing data for training. Anthropic may retain content for a limited period for safety and abuse monitoring.
+Anthropic processes cloud requests with its Claude models as Set by Set's service provider. A request may include the prompt, the last few messages of the chat and a short summary of earlier ones, the workout in progress when you ask during one, bounded selected workout or routine summaries, deterministic tool results, short heart-rate results from your workouts, evidence identifiers, and, only if you turn it on, a compact summary from Apple Health. A request to build a plan also includes your goal, experience, schedule, equipment and any sore areas you named, and an import includes the text of the plan you import. Requests exclude raw heart-rate samples, full traces, daily HealthKit samples, full history, and unrelated notes. The Set by Set gateway stores no prompts, replies, routines, workout context, heart rate, or HealthKit summaries. Anthropic states that it does not train its models on API data by default; Set by Set does not opt in to sharing data for training. Anthropic may retain content for a limited period for safety and abuse monitoring.
 
 ## Data Retention and Deletion
 

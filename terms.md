@@ -6,7 +6,7 @@ permalink: /terms/
 
 # Set by Set Terms of Use
 
-Effective date: October 26, 2026
+Effective date: December 26, 2026
 
 By using Set by Set, you agree to these terms. If you do not agree, do not use the app.
 
@@ -24,26 +24,31 @@ AI-assisted text can be incomplete or inaccurate. Review any generated routine o
 
 ## Subscriptions and Purchases
 
-Set by Set is free to download and use for workout logging, the exercise library, records, iCloud
-sync, up to three routines, and the most recent three months of history.
+Set by Set is free to download and use. Free includes unlimited workout logging, a 3D muscle map
+for each workout, up to three plans, the Apple Watch app, live heart rate, warm-ups and cardio, your
+full history with export, records, streaks, challenges and iCloud sync.
 
-Every Pro purchase unlocks next-set targets and deloads, the Apple Watch app, heart-rate insights
-with Apple Watch or a Bluetooth heart-rate monitor, warm-ups and cardio blocks, charts and full
-history, mid-workout changes, instant workouts, unlimited routines and plans, workout debriefs,
-weekly check-ins, and Coach. It is offered as:
+Every Pro purchase adds weight and rep targets, automatic lighter weeks, the weekly muscle map and
+report, lift charts, heart-rate results for each set, recovery trends, rest timed to heart rate,
+workout changes by asking, instant workouts, workout debriefs, weekly check-ins, unlimited plans,
+Coach, and saving plans from Coach and the Training Library. That includes plans someone shares with
+you by link. From version 1.6, one plan is free to save: the 12-Week Upper / Lower Strength plan. If
+you first downloaded version 1.5 or earlier, you keep the current week's muscle map without Pro. Pro
+is offered as:
 
-- **Set by Set Pro — Monthly**, one month, $3.99 (US), auto-renewing
-- **Set by Set Pro — Yearly**, one year, $24.99 (US), auto-renewing, with a 7-day free trial for
-  new subscribers
-- **Set by Set Pro — Lifetime**, a single non-renewing purchase, $69.99 (US)
+- **Set by Set Pro Monthly**, one month, auto-renewing
+- **Set by Set Pro Yearly**, one year, auto-renewing, with a 14-day free trial for eligible new
+  subscribers
+- **Set by Set Pro Lifetime**, a single purchase that doesn't renew
 
-Every Pro plan includes a monthly allowance of cloud coaching requests that doesn't roll over:
-Monthly and Yearly include 60 Coach answers a month, and Lifetime includes 30, with smaller
-allowances for plan building, plan changes and imports. A request that fails isn't counted. Past
-an allowance, Coach keeps answering on your device until the month resets. No top-ups are sold in
-version 1.0.
+The app and the App Store show the current price in your local currency before you buy. Prices may
+differ by region.
 
-Prices are shown in your local currency inside the app and may differ by region.
+Every Pro purchase includes a monthly allowance of Advanced Coach answers that doesn't roll over: 100
+a month with Monthly and Yearly, and 75 with Lifetime. Plan building, plan changes, imports, instant
+workouts, debriefs and check-ins have their own allowances. A request that fails isn't counted. Past
+an allowance, Coach uses your logged numbers and Apple Intelligence where available until the month
+resets. No top-ups are sold.
 
 Payment is charged to your Apple Account at confirmation of purchase. Subscriptions renew
 automatically unless auto-renewal is turned off at least 24 hours before the end of the current
@@ -55,8 +60,8 @@ you purchase a subscription before the trial ends.
 Purchases are tied to your Apple Account and can be restored on your other devices using the
 Restore Purchase option in the app. Refunds are handled by Apple, not by the developer.
 
-Existing routines and workout history are never deleted if a subscription lapses. Data recorded
-while subscribed remains on your device and becomes visible again if you resubscribe.
+Your plans and workout history are never deleted if a subscription lapses, and your full history
+stays visible. The features that need Pro open again if you resubscribe.
 
 ## Acceptable Use
 
